@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Zujaja - Data Analyst</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+  <header>
+    <h1 style="color: white;">Zujaja Khatri</h1>
+    <p style="color: white;">Data Analyst</p>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('projects') }}">Projects</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>About Me</h2>
+      <p>Hello! I’m <strong>Zujaja Suleman</strong>, a passionate and detail-oriented <strong>Data Analyst</strong> based in Pakistan. I specialize in exploring datasets, identifying patterns, and presenting data-driven insights that lead to better decision-making.</p>
+
+      <p>I enjoy solving real-world problems through analytics, cleaning messy data, creating visualizations, and turning raw data into meaningful stories using Python, SQL, Excel and Power BI.</p>
+
+      <h3>Tools & Technologies I Use</h3>
+      <ul>
+        <li>Python (Pandas, Matplotlib, Seaborn)</li>
+        <li>SQL (Data querying, joins, subqueries)</li>
+        <li>Excel & Power BI</li>
+        <li>HTML, CSS, Flask (basic)</li>
+      </ul>
+
+      <h3>Education</h3>
+      <p>I have completed my <strong>Bachelor’s in Computer Science</strong>, where I developed a strong foundation in programming, databases, and data analysis techniques.</p>
+
+      <h3>My Goal</h3>
+      <p>To grow as a data expert and contribute to meaningful projects that rely on data for smarter decisions and impactful outcomes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Zujaja Suleman. All rights reserved.</p>
+  </footer>
+</body>
+</html>

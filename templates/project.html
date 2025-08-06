@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects | Zujaja - Data Analyst</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1 style="color: white;">Zujaja Khatri</h1>
+    <p style="color: white;">Data Analyst</p>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('projects') }}">Projects</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects">
+      <h2>My Projects</h2>
+      <p>Below are a few data analytics projects I've worked on:</p>
+
+            <div class="project">
+        <h3>1. Global Games Sales Analysis</h3>
+        <p>
+          Conducted a comprehensive analysis of global video game sales to identify key trends, top-performing genres, and platforms. The project involved data cleaning, visualization, and using Python libraries to gain actionable insights into the gaming market.
+        </p>
+        <p><strong>Tools:</strong> Python (Pandas, Matplotlib), Jupyter Notebook</p>
+        <div class="project-links">
+          <a href="https://github.com/Zujajakhatri/Global-Games-Sale-Analysis/blob/master/Session%2022%20Part%201.ipynb" target="_blank" class="project-link">View Project on GitHub</a>
+          <a href="{{ url_for('download_file', filename='Games Copy.csv') }}" class="project-link download-btn" download>Download Dataset</a>
+        </div>
+      </div>
+
+            <div class="project">
+        <h3>2. Phone Addiction Analysis</h3>
+        <p>
+          Performed an exploratory data analysis on a dataset related to teen's smartphone usage to identify patterns, and potential correlations with daily habits. The project used statistical methods and visualizations to uncover insights into teen's phone addiction behavior.
+        </p>
+        <p><strong>Tools:</strong> Python (Pandas, Seaborn), Jupyter Notebook</p>
+        <div class="project-links">
+          <a href="https://github.com/Zujajakhatri/Assignments-DA/blob/master/DA%20B3%20Assignment%2009.ipynb" target="_blank" class="project-link">View Project on GitHub</a>
+          <a href="{{ url_for('download_file', filename='teen_phone_addiction_dataset.csv') }}" class="project-link download-btn" download>Download Dataset</a>
+        </div>
+      </div>
+
+            <div class="project">
+        <h3>3. SQL-Based Data Analysis</h3>
+        <p>
+          Performed an in-depth analysis using Sqlite query and manipulate a dataset, uncovering key business insights. The project demonstrates proficiency in using complex queries, joins, and aggregations to derive meaningful conclusions from raw data.
+        </p>
+        <p><strong>Tools:</strong> SQL, Python</p>
+        <div class="project-links">
+          <a href="https://github.com/Zujajakhatri/Assignments-DA/blob/master/DA%20B3%20Assignment%2011.ipynb" target="_blank" class="project-link">View Project on GitHub</a>
+          <a href="{{ url_for('download_file', filename='database.sqlite') }}" class="project-link download-btn" download>Download Dataset</a>
+        </div>
+      </div>
+      
+
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Zujaja Suleman. All rights reserved.</p>
+  </footer>
+</body>
+</html>

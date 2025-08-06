@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Zujaja - Data Analyst</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+  <header>
+    <h1 style="color: white;">Zujaja Khatri</h1>
+    <p style="color: white;">Data Analyst</p>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('projects') }}">Projects</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h2>Contact Me</h2>
+      <p>You can reach out to me anytime! I'm happy to discuss projects, data collaborations, or any queries.</p>
+
+      <div class="contact-info">
+        <p><strong>Phone:</strong> +92 319 2714885</p>
+        <p><strong>Email:</strong> zujajasuleman2225@gmail.com</p>
+      </div>
+
+      <h3>Send a Message</h3>
+      <form action="https://formspree.io/f/xgvznvnk" method="POST">
+        <label for="name">Your Name:</label><br />
+        <input type="text" id="name" name="name" required><br /><br />
+
+        <label for="email">Your Email:</label><br />
+        <input type="email" id="email" name="_replyto" required><br /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5" required></textarea><br /><br />
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Zujaja Suleman. All rights reserved.</p>
+  </footer>
+</body>
+</html>
