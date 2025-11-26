@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home | Zujaja - Data Analyst</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Zujaja - Data Analyst</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
 </head>
 <body>
   <header>
@@ -21,17 +25,56 @@
     </nav>
   </header>
 
-  <main>
-    <section class="intro">
-      <h2>Welcome to My Portfolio</h2>
-      <p>I help businesses turn raw data into smart decisions. Explore my work and let’s connect!</p>
-      <a href="{{ url_for('projects') }}" class="btn">See My Projects</a>
-       <a href="{{ url_for('download_file', filename='ZUJAJA RESUME DATA ANALYST.pdf') }}" class="btn" download>Download Resume</a>
-    </section>
-  </main>
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Data-Driven Insights,</h1>
+                  <h1> Actionable Results</h1>
+                <p>Hello! I'm Zujaja, a Data Analyst passionate about translating complex datasets into clear, powerful stories that help businesses make smarter decisions.</p>
+                <div class="hero-buttons">
+                    <a href="{{ url_for('projects') }}" class="btn primary-btn">Explore My Work</a>
+                    <a href="{{ url_for('download_file', filename='ZUJAJA RESUME DATA ANALYST (A4).pdf') }}" class="btn secondary-btn" download>Download Resume</a>
+                </div>
+            </div>
+        </section>
 
-  <footer>
-    <p>&copy; 2025 Zujaja Khatri. All rights reserved.</p>
-  </footer>
+        <section class="home-section about-snippet">
+            <h2>About Me</h2>
+            <p>I specialize in uncovering trends, building insightful visualizations, and creating comprehensive reports using a robust toolkit. With a strong foundation in Computer Science, I bring a unique blend of technical expertise and analytical thinking to every project.</p>
+            <a href="{{ url_for('about') }}" class="btn tertiary-btn">Learn More About Me →</a>
+        </section>
+
+        <section class="home-section skills-section">
+            <h2>My Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Proficient in Pandas, Matplotlib, and Seaborn for data manipulation and visualization.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>SQL</h3>
+                    <p>Expertise in data querying, joins, and database management for efficient data retrieval.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Power BI & Excel</h3>
+                    <p>Skilled in creating interactive dashboards and detailed reports to present insights.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Data Storytelling</h3>
+                    <p>Ability to translate complex data findings into a clear and compelling narrative for stakeholders.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section call-to-action">
+            <h2>Ready to Transform Your Data?</h2>
+            <p>Let's connect and discuss how I can help you turn your data into your greatest asset.</p>
+            <a href="{{ url_for('contact') }}" class="btn primary-btn">Get in Touch</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Zujaja Khatri. All rights reserved.</p>
+    </footer>
 </body>
 </html>

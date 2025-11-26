@@ -1,468 +1,550 @@
 /* General Reset */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, sans-serif; /* A professional-looking font */
-  margin: 0;
-  padding: 0;
-  background-color: #f4f7f9; /* A light, soft background color */
-  min-height: 100vh; /* This is crucial for the footer positioning */
-  display: flex;
-  flex-direction: column;
+    font-family: 'Roboto', sans-serif;
+    /* Updated: Light background from palette */
+    background-color: #e7edee; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
+
 main {
-  flex: 1; /* This makes the main content take up all available space */
-  display: flex;
-  justify-content: center; /* Horizontally center the content */
-  align-items: center;     /* Vertically center the content */
-  text-align: center;      /* Center align the text inside */
+    flex: 1;
 }
 
-/* Intro Section Styling */
-.intro {
-  max-width: 700px; /* Limit the width of the text for better readability */
-  padding: 40px;
-}
+/* --- Header & Navigation --- */
 
-.intro h2 {
-  font-size: 3rem; /* Larger font size for the main heading */
-  color: #333;
-  margin-bottom: 20px;
-  font-weight: bold;
-}
-
-.intro p {
-  font-size: 1.2rem;
-  color: #555;
-  line-height: 1.6;
-  margin-bottom: 30px;
-}
-
-/* Button Styling (See My Projects, Download Resume) */
-.btn {
-  display: inline-block;
-  padding: 12px 25px;
-  margin: 0 10px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: background-color 0.3s ease;
-}
-
-/* First Button Style */
-.btn:nth-of-type(1) {
-  background-color: #007bff; /* A prominent blue color */
-  color: white;
-}
-
-.btn:nth-of-type(1):hover {
-  background-color: #0056b3;
-}
-
-/* Second Button Style */
-.btn:nth-of-type(2) {
-  background-color: #6c757d; /* A subtle gray color */
-  color: white;
-}
-
-.btn:nth-of-type(2):hover {
-  background-color: #5a6268;
-}
-/* Navbar */
 header {
-  display: flex;
-  flex-direction: column; /* Items will be stacked one below the other */
-  align-items: center;    /* Items will be centered horizontally */
-  
-  /* Add some padding and background color for the header */
-  background-color: #003366; /* Use your desired dark blue color */
-  padding: 20px 0;
-}
-
-/* For the text inside the header */
-header h1, header p {
-  text-align: center; /* This ensures the text itself is centered within its block */
-  margin: 0;
+    /* Updated: Main dark color from palette */
+    background-color: #1D3557; 
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    height: 180px; 
+    font-family: 'Roboto', sans-serif;
 }
 
 header h1 {
-  font-size: 2.5rem; /* Adjust font size as needed */
-  margin-bottom: 5px; /* Add some space below the name */
+    margin-bottom: 5px;
 }
 
 header p {
-  font-size: 1.2rem;
-  margin-bottom: 20px; /* Add space between 'Data Analyst' and navigation links */
+    font-size: 1.2rem;
+    margin-bottom: 20px;
 }
 
-/* For the navigation links */
 header nav ul {
-  list-style: none; /* Remove bullet points */
-  padding: 0;
-  margin: 0;
-  display: flex; /* This makes the list items appear horizontally */
-  gap: 20px; /* Add space between the links */
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
 }
 
 header nav a {
-  color: white; /* Ensure the links are visible */
-  text-decoration: none;
-  font-weight: bold;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
 }
 
 header nav a:hover {
-  text-decoration: underline; /* Add a hover effect */
-}
-/* Hero Section */
-.hero {
-  background: linear-gradient(to right, #4facfe, #00f2fe);
-  color: white;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  
-  
+    /* Updated: Light accent color for hover */
+    color: #A8DADC; 
 }
 
-.hero h1 {
-  font-size: 3em;
-  margin-bottom: 20px;
-  color: white;
+/* --- Reusable Sections & Buttons --- */
+.home-section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
     text-align: center;
 }
 
-.hero p {
-  font-size: 1.5em;
-  margin-bottom: 20px;
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 0 10px;
+    border-radius: 50px; 
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Roboto', sans-serif;
 }
 
-.hero .btn {
-  padding: 10px 25px;
-  font-size: 1em;
-  background-color: white;
-  color: #00bcd4;
-  text-decoration: none;
-  border-radius: 25px;
-  transition: background-color 0.3s ease;
+.btn:hover {
+    transform: translateY(-3px);
 }
 
-.hero .btn:hover {
-  background-color: #e0f7fa;
+.primary-btn {
+    /* Updated: Main dark color */
+    background-color: #1D3557; 
+    color: white;
 }
 
-
-/* Section Styling */
-section {
-  padding: 60px 20px;
-  max-width: 1000px;
-  margin: 0 auto;
+.primary-btn:hover {
+    /* Updated: Darker shade of main color */
+    background-color: #101F35; 
 }
 
-/* Footer */
-/* Footer Styling */
+.secondary-btn {
+    /* Updated: Steel Blue color from palette */
+    background-color: #457B9D; 
+    color: white;
+}
+
+.secondary-btn:hover {
+    /* Slightly darker steel blue */
+    background-color: #3A6987;
+}
+
+.tertiary-btn {
+    background-color: transparent;
+    /* Updated: Main dark color */
+    color: #1D3557;
+    /* Updated: Main dark color for border */
+    border: 2px solid #1D3557;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+
+.tertiary-btn:hover {
+    /* Updated: Main dark color for fill */
+    background-color: #1D3557;
+    color: white;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-image: url('/static/images/data\ analyst.png'); 
+    background-size: 1000px;
+    background-repeat: no-repeat;
+    background-position: right 30px;
+    position: relative;
+    padding: 150px 10px;
+    /* Updated: Main dark color for text */
+    color: #1D3557;
+    font-family: 'Roboto', sans-serif;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    padding-left: 30px;
+    font-family: 'Roboto', sans-serif;
+}
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin: 0;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    /* Updated: Main dark color */
+    color: #1D3557;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: 0; 
+    line-height: 1.6;
+    /* Updated: Main dark color */
+    color: #1D3557;
+}
+
+.hero-buttons .btn {
+    font-size: 1.1rem;
+    margin-top: 40px;
+}
+
+/* --- Skills Section --- */
+.skills-section h2 {
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+    font-size: 1.5rem;
+    /* Updated: Main dark color */
+    color: #1D3557;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* --- About & Call to Action Snippets --- */
+.about-snippet p, .call-to-action p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.about-snippet h2, .call-to-action h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    /* Updated: Main dark color */
+    color: #1D3557;
+}
+
+/* --- Footer --- */
 footer {
-  background-color: #003366; /* Match the header color */
-  color: white;
-  text-align: center;
-  padding: 15px 0;
-  margin-top: 200px; /* This is the key property */
+    /* Updated: Main dark color */
+    background-color: #1D3557;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
 }
 
 footer p {
-  margin: 0;
-  font-size: 0.9rem;
+    margin: 0;
+    font-size: 0.9rem;
 }
 
 
 /*ABOUT CSS*/
 .about {
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 40px;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Lato', sans-serif;
 }
 
 /* Main Heading */
 .about h2 {
-  font-size: 2.5rem;
-  color: #002244; /* Your dark blue */
-  margin-bottom: 20px;
-  position: relative;
-  display: inline-block;
+    font-size: 2.5rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35; 
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
 }
 
 .about h2::after {
-  content: '';
-  width: 80px;
-  height: 4px;
-  background-color: #007bff; /* A lighter blue accent */
-  position: absolute;
-  bottom: -10px;
-  left: 50%;
-  transform: translateX(-50%);
+    content: '';
+    width: 80px;
+    height: 4px;
+    /* Updated: Light accent color */
+    background-color: #A8DADC; 
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 /* Paragraphs */
 .about p {
-  font-size: 1.1rem;
-  color: #555;
-  line-height: 1.6;
-  margin-bottom: 20px;
-  text-align: justify;
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify;
+    font-family: 'Poppins', sans-serif;
 }
 
 .about p strong {
-  color: #002244;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
 }
 
 /* Sub-headings */
 .about h3 {
-  font-size: 1.5rem;
-  color: #002244;
-  margin-top: 30px;
-  margin-bottom: 15px;
+    font-size: 1.5rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
+    margin-top: 30px;
+    margin-bottom: 15px;
 }
 
 /* List of Skills */
 .about ul {
-  list-style-type: none;
-  padding: 0;
-  margin-bottom: 30px;
-  display: inline-block;
-  text-align: left;
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 30px;
+    display: inline-block;
+    text-align: left;
 }
 
 .about ul li {
-  background-color: #f0f8ff; /* Very light blue */
-  padding: 10px 20px;
-  margin: 8px 0;
-  border-left: 4px solid #007bff;
-  color: #002244;
-  font-weight: bold;
-  font-size: 1rem;
-  border-radius: 5px;
+    /* Updated: Lightest background color */
+    background-color: #F1FAEE; 
+    padding: 10px 20px;
+    margin: 8px 0;
+    /* Updated: Light accent color */
+    border-left: 4px solid #A8DADC;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 5px;
 }
 
 
 
 /* Projects Section */
 .projects {
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 40px;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  text-align: center;
+    max-width: 900px;
+    margin: 40px auto;
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
 }
 
 /* Main Heading */
 .projects h2 {
-  font-size: 2.5rem;
-  color: #002244; /* Your dark blue */
-  margin-bottom: 20px;
-  position: relative;
-  display: inline-block;
+    font-size: 2.5rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35; 
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
 }
 
 .projects h2::after {
-  content: '';
-  width: 80px;
-  height: 4px;
-  background-color: #007bff; /* A lighter blue accent */
-  position: absolute;
-  bottom: -10px;
-  left: 50%;
-  transform: translateX(-50%);
+    content: '';
+    width: 80px;
+    height: 4px;
+    /* Updated: Light accent color */
+    background-color: #A8DADC; 
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
-.projects > p { /* Targeting the intro paragraph specifically */
-  font-size: 1.1rem;
-  color: #555;
-  margin-bottom: 40px;
+.projects > p { 
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 40px;
 }
 
 /* Project Card Styling */
 .project {
-  text-align: left; /* Align text inside the card to the left */
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 25px;
-  margin-bottom: 25px;
-  background-color: #f9f9f9;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left; 
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #f9f9f9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
 .project h3 {
-  font-size: 1.8rem;
-  color: #002244;
-  margin-top: 0;
-  margin-bottom: 10px;
-  border-bottom: 2px solid #007bff;
-  display: inline-block;
-  padding-bottom: 5px;
+    font-size: 1.8rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
+    margin-top: 0;
+    margin-bottom: 10px;
+    /* Updated: Light accent color for border */
+    border-bottom: 2px solid #A8DADC;
+    display: inline-block;
+    padding-bottom: 5px;
 }
 
 .project p {
-  font-size: 1rem;
-  color: #666;
-  line-height: 1.6;
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
 }
 
 .project p strong {
-  color: #002244;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
 }
 
 
 /* Add this code to your style.css file */
 
 .project-card .project-link, .project .project-link {
-  display: inline-block;
-  background-color: #007bff; /* Light blue accent color */
-  color: white;
-  padding: 10px 20px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 15px; /* Add some space above the link */
-  transition: background-color 0.3s ease;
+    display: inline-block;
+    /* Updated: Light accent color */
+    background-color: #A8DADC; 
+    /* Changed to dark text for contrast on light accent */
+    color: #1D3557; 
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px; 
+    transition: background-color 0.3s ease;
 }
 
 .project-card .project-link:hover, .project .project-link:hover {
-  background-color: #0056b3; /* Darker blue on hover */
+    /* Updated: Darker shade of accent color */
+    background-color: #8DC4C6; 
 }
 /* Contact Section Styling */
 .contact {
-  max-width: 600px; /* Thoda kam width, forms ke liye better hai */
-  margin: 40px auto;
-  padding: 40px;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  text-align: center;
+    max-width: 600px; 
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
 }
 
 .contact h2 {
-  font-size: 2.5rem;
-  color: #002244;
-  margin-bottom: 20px;
-  position: relative;
-  display: inline-block;
+    font-size: 2.5rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
 }
 
 .contact h2::after {
-  content: '';
-  width: 80px;
-  height: 4px;
-  background-color: #007bff;
-  position: absolute;
-  bottom: -10px;
-  left: 50%;
-  transform: translateX(-50%);
+    content: '';
+    width: 80px;
+    height: 4px;
+    /* Updated: Light accent color */
+    background-color: #A8DADC;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .contact > p {
-  font-size: 1.1rem;
-  color: #555;
-  margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
 }
 
 /* Contact Info Styling */
 .contact-info {
-  margin-bottom: 30px;
+    margin-bottom: 30px;
 }
 
 .contact-info p {
-  font-size: 1.1rem;
-  color: #333;
-  line-height: 1.5;
-  margin: 5px 0;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.5;
+    margin: 5px 0;
 }
 
 .contact-info strong {
-  color: #002244;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
 }
 
 /* Form Styling */
 .contact form {
-  text-align: left; /* Form elements ko left align karein */
+    text-align: left; 
 }
 
 .contact h3 {
-  font-size: 1.5rem;
-  color: #002244;
-  margin-top: 30px;
-  margin-bottom: 20px;
-  text-align: center; /* Heading ko center karein */
+    font-size: 1.5rem;
+    /* Updated: Darker shade of main color */
+    color: #101F35;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-align: center; 
 }
 
 .contact form label {
-  font-size: 1rem;
-  color: #333;
-  font-weight: bold;
+    font-size: 1rem;
+    color: #333;
+    font-weight: bold;
 }
 
 .contact form input[type="text"],
 .contact form input[type="email"],
 .contact form textarea {
-  width: 100%;
-  padding: 12px;
-  margin-top: 5px;
-  margin-bottom: 20px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  box-sizing: border-box; /* Padding aur border width ko include karein */
-  font-size: 1rem;
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-size: 1rem;
 }
 
 .contact form textarea {
-  resize: vertical; /* User ko textarea resize karne de, but vertically only */
+    resize: vertical; 
 }
 
 .contact form button {
-  background-color: #002244; /* Dark blue button */
-  color: white;
-  padding: 15px 30px;
-  border: none;
-  border-radius: 5px;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-  display: block; /* Button ko full-width karein */
-  width: 100%;
+    /* Updated: Darker shade of main color for button */
+    background-color: #1D3557; 
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block; 
+    width: 100%;
 }
 
 .contact form button:hover {
-  background-color: #004488; /* Darker shade on hover */
+    /* Updated: Main dark color on hover */
+    background-color: #132238; 
 }
 
 
 /* Responsive */
 @media (max-width: 768px) {
-  nav ul {
-    flex-direction: column;
-    gap: 10px;
-  }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
 
-  .hero h1 {
-    font-size: 2.2em;
-  }
+    .hero h1 {
+        font-size: 2.2em;
+    }
 
-  .hero p {
-    font-size: 1em;
-  }
+    .hero p {
+        font-size: 1em;
+    }
 }
